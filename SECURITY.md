@@ -5,7 +5,7 @@
 Do not open a public issue. Use one of these:
 
 - **Report a vulnerability**, on the *Security* tab of the repository. Only the maintainers see it.
-- **[contact@songbird-fw.com](mailto:contact@songbird-fw.com)**, if you prefer e-mail or don't see that button.
+- **[contact@songbird-fw.org](mailto:contact@songbird-fw.org)**, if you prefer e-mail or don't see that button.
 
 Say what you did, what happened, and which commit you used. A packet capture, a configuration or a failing test helps most. Remove real addresses and secrets.
 
